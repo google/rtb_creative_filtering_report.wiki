@@ -97,3 +97,6 @@ From there, scroll down a bit to find the **Google Cloud Platform (GCP) Project*
 
 Click on **Change Project**, paste in your **Project Number** and you're good to go!
 
+![image](https://user-images.githubusercontent.com/22512995/186287072-4e45a39c-785f-43ae-90f9-7e0ab0f11784.png)
+
+
